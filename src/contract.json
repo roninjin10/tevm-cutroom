@@ -1,0 +1,80 @@
+{
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "buyer",
+          "type": "address"
+        }
+      ],
+      "name": "Taken",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "received",
+          "type": "uint256"
+        }
+      ],
+      "name": "WrongPrice",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "buyer",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "price",
+          "type": "uint256"
+        }
+      ],
+      "name": "Sold",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "PRICE",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "buy",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "runtime": "0x608060405260043610610033575f3560e01c80638d859f3e146100375780638da5cb5b1461005f578063a6f2ae3a14610095575b5f5ffd5b348015610042575f5ffd5b5061004c6103e881565b6040519081526020015b60405180910390f35b34801561006a575f5ffd5b505f5461007d906001600160a01b031681565b6040516001600160a01b039091168152602001610056565b61009d61009f565b005b6103e834146100c85760405163028a40b960e51b81523460048201526024015b60405180910390fd5b5f546001600160a01b0316156100ff575f5460405163b338cc3360e01b81526001600160a01b0390911660048201526024016100bf565b5f80546001600160a01b031916339081179091556040513481527fae92ab4b6f8f401ead768d3273e6bb937a13e39827d19c6376e8fd4512a05d9a9060200160405180910390a256fea2646970667358221220c67be72fcd0600ff6fc25f6706c1db1dc82d3827606c3359967d578f8bb4bde064736f6c634300081e0033"
+}

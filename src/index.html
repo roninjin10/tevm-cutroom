@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101013" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>The Last Seat · Cutroom</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" href="./inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+    <div role="status" id="toast"></div>
+    <div class="sr" aria-live="polite" id="live"></div>
+    <input hidden type="file" id="file" accept=".json,application/json" />
+    <noscript>Enable JavaScript to run Tevm on this device.</noscript>
+  </body>
+</html>
